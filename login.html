@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A curated collection of sneakers for every day." />
+    <title>Login | Kickoff</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-access="guest">
+    <nav class="navbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark"><i class="fa-solid fa-shoe-prints"></i></span>
+        <span class="logo-name"><b>KICKOFF</b><span>SNEAKER STORE</span></span>
+      </a>
+    </nav>
+    <main class="container auth-wrap">
+      <section class="auth-card">
+        <h2>Welcome back</h2>
+        <p class="sub">Sign in to your Kickoff account</p>
+        <form id="loginForm">
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter email" autocomplete="email" required />
+          </div>
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" class="form-control" id="password" placeholder="Enter password" autocomplete="current-password" required />
+          </div>
+          <div class="form-check">
+            <input type="checkbox" id="rememberMe" />
+            <label for="rememberMe">Remember me</label>
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Login</button>
+          <p class="mt">Don't have an account? <a href="register.html">Register</a></p>
+          <p class="form-message" id="formMessage" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="js/products.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="A curated collection of sneakers for every day." />
+    <title>Register | Kickoff</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-access="guest">
+    <nav class="navbar">
+      <a class="logo" href="index.html">
+        <span class="logo-mark"><i class="fa-solid fa-shoe-prints"></i></span>
+        <span class="logo-name"><b>KICKOFF</b><span>SNEAKER STORE</span></span>
+      </a>
+    </nav>
+    <main class="container auth-wrap">
+      <section class="auth-card">
+        <h2>Create account</h2>
+        <p class="sub">Join the Kickoff store</p>
+        <form id="registerForm">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="firstName">First name</label>
+              <input type="text" class="form-control" id="firstName" placeholder="First name" autocomplete="given-name" required />
+            </div>
+            <div class="form-group">
+              <label for="lastName">Last name</label>
+              <input type="text" class="form-control" id="lastName" placeholder="Last name" autocomplete="family-name" required />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" class="form-control" id="email" placeholder="Enter email" autocomplete="email" required />
+          </div>
+          <div class="form-group">
+            <label for="password">Password</label>
+            <input type="password" class="form-control" id="password" placeholder="At least 6 characters" minlength="6" autocomplete="new-password" required />
+          </div>
+          <button type="submit" class="btn btn-primary btn-block">Create account</button>
+          <p class="mt">Already have an account? <a href="login.html">Login</a></p>
+          <p class="form-message" id="formMessage" role="status"></p>
+        </form>
+      </section>
+    </main>
+
+    <script src="js/products.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>

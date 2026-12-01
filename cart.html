@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="A curated collection of sneakers for every day."
+    />
+    <title>Your Cart | Kickoff</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body data-access="user">
+    <nav class="navbar">
+      <a class="logo" href="loggedin.html">
+        <span class="logo-mark"><i class="fa-solid fa-shoe-prints"></i></span>
+        <span class="logo-name"><b>KICKOFF</b><span>SNEAKER STORE</span></span>
+      </a>
+      <div class="nav-right">
+        <span id="usernameDisplay" class="username"></span>
+        <div class="cart-wrap">
+          <button class="cart-btn" id="cartDropdown" type="button">
+            <i class="fa-solid fa-bag-shopping"></i> Cart
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+          <div id="cartDropdownMenu" class="cart-dropdown">
+            <div id="cartDropdownItems"></div>
+            <div class="divider"></div>
+            <a href="cart.html" class="dropdown-link"
+              >View cart and favorites</a
+            >
+          </div>
+        </div>
+        <button type="button" onclick="logout()" class="btn btn-danger-outline">
+          Logout
+        </button>
+      </div>
+    </nav>
+    <main class="container cart-page">
+      <div class="cart-items" id="cart-items"></div>
+      <h3 class="total">Total Price: $<span id="totalPrice">0</span></h3>
+      <div class="cart-buttons">
+        <button
+          type="button"
+          class="btn btn-danger-outline"
+          onclick="clearCart()"
+        >
+          <i class="fa-solid fa-trash-can"></i> Clear Cart
+        </button>
+        <a class="btn btn-primary" href="loggedin.html">Continue shopping</a>
+      </div>
+      <hr />
+      <h3 class="favorite-title">Favorite Items</h3>
+      <div id="favorite-items" class="favorite-items-container"></div>
+    </main>
+
+    <script src="js/products.js"></script>
+    <script src="js/script.js"></script>
+  </body>
+</html>
